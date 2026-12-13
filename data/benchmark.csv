@@ -1,0 +1,15 @@
+provider,model,starts_usd_mo,annual_lockin,per_seat,credits_expire,miss_refunded,plain_english,remote_mcp,x402_mpp,datacircle_score,eff_usd_1k_emails,url
+PeopleSearch.im,Pay-as-you-go packs + optional rollover,5,false,false,false,true,true,true,true,92,53.57,https://peoplesearch.im/pricing
+Apollo.io,Per-seat annual subscription + credit pool,49,true,true,true,false,false,false,false,,118,https://peoplesearch.im/compare/apollo-io
+ZoomInfo,"Custom annual contract ($14,995+/yr)",1250,true,true,true,false,false,false,false,,450,https://peoplesearch.im/compare/zoominfo
+Hunter.io,Credit-metered monthly/annual subscription,37,false,false,true,true,false,false,false,,98,https://peoplesearch.im/compare/hunter-io
+Lusha,Per-seat credit-metered subscription,37,true,true,true,false,false,false,false,,145,https://peoplesearch.im/compare/lusha
+RocketReach,Per-user lookup allowance subscription,39,false,true,true,false,false,false,false,,160,https://peoplesearch.im/compare/rocketreach
+ContactOut,Per-seat subscription with monthly caps,49,true,true,true,false,false,false,false,,140,https://peoplesearch.im/compare/contactout
+People Data Labs,Separate monthly Person & Company Pro APIs,98,false,false,true,true,false,false,false,,280,https://peoplesearch.im/compare/people-data-labs
+Clay,Workspace subscription (Actions + Data Credits),185,false,false,true,true,true,false,false,,135,https://peoplesearch.im/compare/clay
+Snov.io,Monthly credit & recipient subscription,39,false,false,true,true,false,false,false,,78,https://peoplesearch.im/compare/snov-io
+Dropcontact,Monthly enrichment subscription,86,false,false,true,true,false,false,false,,148,https://peoplesearch.im/compare/dropcontact
+Kaspr,Per-user subscription ($65-$99/user/mo),65,true,true,true,false,false,false,false,,195,https://peoplesearch.im/compare/kaspr
+Clearbit (Breeze),HubSpot Credits on paid HubSpot seat,100,true,true,true,false,false,false,false,,220,https://peoplesearch.im/compare/clearbit
+Proxycurl,"Discontinued (shut down July 4, 2025)",,false,false,false,false,false,false,false,,,https://peoplesearch.im/compare/proxycurl
